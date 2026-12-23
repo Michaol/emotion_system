@@ -1,6 +1,6 @@
 # Emotion Engine 2.3.1
 
-[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=Michaol_emotion_system&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=Michaol_emotion_system)
+[![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-254cc4)](./LICENSE) [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=Michaol_emotion_system&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=Michaol_emotion_system)
 
 [中文](#中文) | [English](#english) | [🤖 For AI Agents](FOR_AI.md)
 
@@ -297,7 +297,4 @@ emotion-bridge
 
 ## License
 
-**CC BY-NC 4.0 (Attribution-NonCommercial 4.0 International)**
-
-- **Permitted**: Attribution, Non-Commercial use, Modification, Distribution.
-- **Forbidden**: Any commercial use for profit purposes.
+Licensed under the [MITNC-1.0](./LICENSE) license.

@@ -7,6 +7,8 @@ name = "emotion-engine"
 version = "2.3.1"
 description = "Emotion Engine — VAD-based emotional simulation for AI agents, exposed as MCP server"
 requires-python = ">=3.10"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 dependencies = [
     "fastmcp>=2.0",
     "fastapi>=0.100",

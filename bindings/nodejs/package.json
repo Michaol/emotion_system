@@ -8,7 +8,7 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
+  "license": "SEE LICENSE IN ../../LICENSE",
   "type": "commonjs",
   "devDependencies": {
     "@napi-rs/cli": "^3.5.1",
